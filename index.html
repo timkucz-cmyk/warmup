@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- Nur eigene Dateien, nichts wird gesendet. unsafe-inline bei style: KaTeX setzt Maße als style-Attribut. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Warmup">
+<meta name="robots" content="noindex">
+<title>Warmup-Generator</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wahl">
+  <header class="kopf"><h1>Warmup</h1><div id="faecher" class="segment" role="group" aria-label="Fach"></div>
+    <div id="stufen" class="segment" role="group" aria-label="Klasse"></div><span class="fueller"></span>
+    <button id="hell" class="rund" type="button" aria-label="Hell oder dunkel" title="Hell | Dunkel"></button></header>
+  <main><nav id="themen" aria-label="Themen"></nav><section id="saetze" aria-label="Aufgaben"></section></main>
+  <footer id="leiste"></footer>
+</div>
+<div id="schau" hidden></div>
+<div id="ansage" class="nur-ohr" aria-live="polite"></div>
+<noscript>JavaScript ist nötig.</noscript>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="icons.js"></script>
+<script src="satz.js"></script>
+<script src="inhalte/katalog.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

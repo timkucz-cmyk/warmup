@@ -1,0 +1,10 @@
+STAND.md
+werkzeug/AUTOR.md
+werkzeug/THEMEN.md
+werkzeug/sachfragen.json
+.arbeit/
+.claude/
+__pycache__/
+Thumbs.db
+desktop.ini
+.DS_Store
