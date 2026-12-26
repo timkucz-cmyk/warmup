@@ -49,7 +49,7 @@ WARMUP.thema('mq2-stochastik', { unterthemen: [
   { id: 'prognose', name: 'Prognoseintervall', saetze: [
     [
       { a: R`Was ist beim Prognoseintervall bekannt, was wird vorhergesagt?`, l: R`bekannt: $p$, vorhergesagt: Ergebnis der Stichprobe`, min: 1 },
-      { a: R`**Geben Sie** das $95 %$-Prognoseintervall für die Trefferzahl mit $\mu$ und $\sigma$ **an**.`, l: R`$[\mu-2\sigma;\mu+2\sigma]$`, w: R`$2\sigma$-Regel`, min: .5 },
+      { a: R`**Geben Sie** das $95 %$-Prognoseintervall für die Trefferzahl mit $\mu$ und $\sigma$ **an** (Faktor auf Ganze gerundet).`, l: R`$[\mu-2\sigma;\mu+2\sigma]$`, w: R`$2\sigma$-Regel`, min: .5 },
       { a: R`$X$ ist binomialverteilt mit $n=100$, $p=0,5$. **Bestimmen Sie** das $95 %$-Prognoseintervall.`, l: R`$[40;60]$`, w: R`$\mu=50$, $\sigma=5$`, p: 'V(100*0.5-2*sqrt(100*0.5*0.5),100*0.5+2*sqrt(100*0.5*0.5))', min: 1.5 },
       { a: R`Das $95 %$-Prognoseintervall ist $[70;90]$, beobachtet werden $93$ Treffer. Ist die Abweichung signifikant?`, l: R`Ja, denn $93$ liegt außerhalb des Intervalls.`, p: '93>90 or 93<70', min: .5 },
     ],

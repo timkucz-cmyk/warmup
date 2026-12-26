@@ -69,7 +69,7 @@ WARMUP.thema('pq1-induktion', { unterthemen: [
       { a: R`Ein Magnet wird von einem Metallring wegbewegt. Welche Kraft wirkt zwischen Ring und Magnet?`, l: 'eine anziehende Kraft', w: 'Der Strom hemmt das Entfernen.', min: 1, afb: 2 },
     ],
     [
-      { a: R`Die Schleife wird in das Magnetfeld geschoben (Kreuze: in die Zeichenebene hinein). Welchen Drehsinn hat der Induktionsstrom (technische Richtung)?`, l: 'gegen den Uhrzeigersinn', w: 'linke Hand: Elektronen laufen im Uhrzeigersinn', min: 1.5, afb: 2, bild: schleife() },
+      { a: R`Die Schleife wird weiter in das Magnetfeld geschoben (Kreuze: in die Zeichenebene hinein). In welchem Drehsinn bewegen sich die Elektronen in der Schleife?`, l: 'im Uhrzeigersinn', w: 'linke Hand: rechts im Feld Kraft nach unten', min: 1.5, afb: 2, bild: schleife() },
       { a: R`Was sind Wirbelströme?`, l: 'Induktionsströme in ausgedehnten Metallstücken', min: .5 },
       { a: R`Wofür steht das Minuszeichen im Induktionsgesetz?`, l: 'für die Lenz’sche Regel: Die Spannung wirkt der Flussänderung entgegen.', min: 1 },
       { a: R`In welche Energieform wird elektrische Energie umgewandelt, wenn Wirbelströme durch Metall fließen?`, l: 'in innere Energie (das Metall wird wärmer)', min: .5 },

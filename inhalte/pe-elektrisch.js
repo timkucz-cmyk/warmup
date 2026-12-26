@@ -141,7 +141,7 @@ WARMUP.thema('pe-elektrisch', { unterthemen: [
     [
       { a: R`Ein geladenes Öltröpfchen schwebt im Plattenkondensator (Millikan-Versuch). Welche Bedingung gilt (ohne Auftrieb)?`, l: R`$F_\text{el}=F_G$, also $q\cdot E=m\cdot g$`, min: .5 },
       { a: R`Was zeigte Millikan über die Ladung der Öltröpfchen?`, l: R`Sie ist immer ein ganzzahliges Vielfaches der Elementarladung.`, min: .5 },
-      { a: R`Ein Öltröpfchen schwebt im Plattenkondensator. Die Spannung wird erhöht. Wie bewegt es sich?`, l: 'nach oben', w: 'Die elektrische Kraft ist jetzt größer als die Gewichtskraft.', min: .5 },
+      { a: R`Ein Öltröpfchen schwebt im Plattenkondensator. Die Spannung wird erhöht. In welche Richtung setzt es sich in Bewegung?`, l: 'nach oben', w: 'Die elektrische Kraft ist jetzt größer als die Gewichtskraft.', min: .5 },
       { a: R`Ein Öltröpfchen ($F_G=3,2\cdot 10^{-14} N$) schwebt bei $E=10^5 V/m$. Wie viele Elementarladungen ($1,6\cdot 10^{-19} C$) trägt es?`, l: R`$2$`, w: R`$q=3,2\cdot 10^{-19} C$`, p: '3.2*10**-14*N/(10**5*V/m)/(1.6*10**-19*C)', min: 1.5, afb: 2 },
     ],
   ] },
