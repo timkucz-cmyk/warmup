@@ -1,7 +1,7 @@
-/* Physik Q1 – Magnetisches Feld. Datenformat: README.md */
+/* Physik Q1 – Magnetisches Feld (Handregeln: linke Hand, Elektronen). Datenformat: README.md */
 'use strict';
 (() => {
-// Magnetfeld senkrecht zur Zeichenebene: Kreuze (hinein) oder Punkte (heraus), dazu ein Pfeil (v oder I) und ein Teilchenname
+// Magnetfeld senkrecht zur Zeichenebene: Kreuze (hinein) oder Punkte (heraus), dazu ein Pfeil (v oder Elektronen im Leiter) und ein Teilchenname
 const feld = (hinein, von, nach, text, name) => {
   const punkte = { E: von, F: nach }, linien = []; let dots = name ? 'E' : '';
   const z = [...'abcdefghijklmnopqrstuvwxyzGHIJKLMNOPQRSTUVWXYZΓΔΘΛ'], d = .16;
@@ -19,8 +19,8 @@ WARMUP.thema('pq1-magnetfeld', { unterthemen: [
   { id: 'feldlinien', name: 'Feldlinien, Leiter und Spule', saetze: [
     [
       { a: R`Welche Form haben die Magnetfeldlinien um einen langen, geraden, stromdurchflossenen Leiter?`, l: 'konzentrische Kreise um den Leiter', min: .5 },
-      { a: R`Was zeigen Daumen und gekrümmte Finger bei der Rechte-Faust-Regel für einen geraden Leiter an?`, l: 'Daumen: technische Stromrichtung, Finger: Richtung der Feldlinien', min: .5 },
-      { a: R`Im Leiter $M$ fließt der Strom (technische Richtung) aus der Zeichenebene heraus. In welche Richtung zeigt das Magnetfeld im Punkt $P$?`, l: 'nach oben', w: 'Daumen zu Ihnen, Finger gegen den Uhrzeigersinn', min: 1.5, afb: 2,
+      { a: R`Was zeigen Daumen und gekrümmte Finger bei der Linke-Faust-Regel für einen geraden Leiter an?`, l: 'Daumen: Bewegung der Elektronen, Finger: Richtung der Feldlinien', min: .5 },
+      { a: R`Im Leiter $M$ bewegen sich die Elektronen in die Zeichenebene hinein. In welche Richtung zeigt das Magnetfeld im Punkt $P$?`, l: 'nach oben', w: 'linke Faust, Daumen hinein: Feld gegen den Uhrzeigersinn', min: 1.5, afb: 2,
         bild: { punkte: { M: [0, 0], P: [2, 0] }, kreise: [['M', 1], ['M', 2]], dots: 'MP', namen: { M: '$M$', P: '$P$' } } },
       { a: R`Wie verlaufen die Feldlinien eines Stabmagneten außerhalb und innerhalb des Magneten?`, l: 'außen vom Nord- zum Südpol, innen vom Süd- zum Nordpol', min: 1 },
     ],
@@ -32,7 +32,7 @@ WARMUP.thema('pq1-magnetfeld', { unterthemen: [
     ],
     [
       { a: R`Welche Entdeckung machte Oersted mit einer Kompassnadel neben einem Draht?`, l: 'Elektrischer Strom erzeugt ein Magnetfeld.', min: .5 },
-      { a: R`Ein Leiter verläuft senkrecht, die technische Stromrichtung ist nach oben. Zeigt das Magnetfeld rechts vom Leiter in die Zeichenebene hinein oder heraus?`, l: 'hinein', w: 'rechte Faust, Daumen nach oben', min: 1 },
+      { a: R`Ein Leiter verläuft senkrecht, die Elektronen bewegen sich darin nach unten. Zeigt das Magnetfeld rechts vom Leiter in die Zeichenebene hinein oder heraus?`, l: 'hinein', w: 'linke Faust, Daumen nach unten', min: 1 },
       { a: R`Wodurch unterscheiden sich magnetische Feldlinien von denen eines elektrostatischen Feldes?`, l: 'Sie sind geschlossen, haben also keinen Anfang und kein Ende.', w: 'Es gibt keine einzelnen magnetischen Pole.', min: 1 },
       { a: R`Zwei parallele Leiter werden in gleicher Richtung vom Strom durchflossen. Ziehen sie sich an oder stoßen sie sich ab?`, l: 'Sie ziehen sich an.', w: 'Leiter 2 liegt im Magnetfeld von Leiter 1.', min: 1, afb: 2 },
     ],
@@ -47,14 +47,14 @@ WARMUP.thema('pq1-magnetfeld', { unterthemen: [
     [
       { a: R`**Drücken Sie** $1 T$ durch die Einheiten Newton, Ampere und Meter **aus**.`, l: R`$1 T=\frac{1 N}{1 A\cdot 1 m}$`, p: '1*T', min: .5 },
       { a: R`Ein $0,2 m$ langer Leiter ($I=3 A$) liegt senkrecht zu einem Feld mit $B=0,5 T$. **Berechnen Sie** die Kraft.`, l: R`$F=0,3 N$`, w: R`$F=B\cdot I\cdot l$`, p: '0.5*T*3*A*0.2*m', min: 1 },
-      { a: R`Das Magnetfeld zeigt in die Zeichenebene hinein, $I$ ist die technische Stromrichtung. In welche Richtung wirkt die Kraft auf den Leiter?`, l: 'nach oben', w: 'rechte Hand: Daumen rechts, Zeigefinger hinein', min: 1.5, afb: 2, bild: feld(true, ...RE, '$I$') },
+      { a: R`Das Magnetfeld zeigt in die Zeichenebene hinein. Die Elektronen im Leiter bewegen sich nach links. In welche Richtung wirkt die Kraft auf den Leiter?`, l: 'nach oben', w: 'linke Hand: Daumen links, Zeigefinger hinein', min: 1.5, afb: 2, bild: feld(true, RE[1], RE[0], 'e⁻') },
       { a: R`Ist die magnetische Flussdichte ein Skalar oder ein Vektor?`, l: 'ein Vektor in Richtung der Feldlinien', min: .5 },
     ],
     [
       { a: R`Ein $0,1 m$ langer Leiter liegt senkrecht zum Magnetfeld. **Bestimmen Sie** $B$ aus dem Diagramm.`, l: R`$B=0,2 T$`, w: R`$\frac{0,08 N}{4 A\cdot 0,1 m}$`, p: '0.08*N/(4*A*0.1*m)', min: 1.5, afb: 2,
         bild: { graph: { x: [0, 5], y: [0, 0.1], ex: 1, ey: .02, nx: '$I$ in A', ny: '$F$ in N', linien: [[[0, 0], [5, .1]]], punkte: { ' ': [4, .08] } } } },
       { a: R`Stromstärke und Leiterlänge im Magnetfeld werden beide verdoppelt. Wie ändert sich die Kraft auf den Leiter?`, l: 'Sie vervierfacht sich.', w: R`$F=B\cdot I\cdot l$`, min: 1 },
-      { a: R`Welche Finger gehören bei der Drei-Finger-Regel (rechte Hand) zu $I$, $B$ und $F$?`, l: R`Daumen: $I$, Zeigefinger: $B$, Mittelfinger: $F$`, min: .5 },
+      { a: R`Was zeigen die drei Finger der linken Hand bei der Drei-Finger-Regel an?`, l: 'Daumen: Bewegung der Elektronen, Zeigefinger: Magnetfeld, Mittelfinger: Kraft', min: .5 },
       { a: R`Wie groß ist die Flussdichte des Erdmagnetfelds in Deutschland etwa?`, wahl: [R`$50 µT$`, R`$50 mT$`, R`$5 T$`], l: R`A: $50 µT$`, min: .5 },
     ],
     [
@@ -68,7 +68,7 @@ WARMUP.thema('pq1-magnetfeld', { unterthemen: [
     [
       { a: R`**Geben Sie** den Betrag der Lorentzkraft auf eine Ladung $q$ **an**, die sich mit $v$ senkrecht zu einem Magnetfeld bewegt.`, l: R`$F_L=q\cdot v\cdot B$`, min: .5 },
       { a: R`Ein Elektron ($e=1,6\cdot 10^{-19} C$) fliegt mit $10^7 m/s$ senkrecht zu einem Feld mit $0,1 T$. **Berechnen Sie** die Lorentzkraft.`, l: R`$F_L=1,6\cdot 10^{-13} N$`, p: '1.6*10**-19*C*10**7*m/s*0.1*T', min: 1 },
-      { a: R`Das Magnetfeld zeigt in die Zeichenebene hinein. In welche Richtung wirkt die Kraft auf das Proton?`, l: 'nach oben', w: 'rechte Hand: Daumen rechts, Zeigefinger hinein', min: 1.5, afb: 2, bild: feld(true, ...RE, '$v$', 'p⁺') },
+      { a: R`Das Magnetfeld zeigt in die Zeichenebene hinein. In welche Richtung wirkt die Kraft auf das Proton?`, l: 'nach oben', w: R`linke Hand: Daumen links (entgegen $\vec{v}$, Ladung positiv), Zeigefinger hinein`, min: 1.5, afb: 2, bild: feld(true, ...RE, '$v$', 'p⁺') },
       { a: R`Wie groß ist die Lorentzkraft auf ein ruhendes Elektron im Magnetfeld?`, l: R`$F_L=0$`, min: .5 },
     ],
     [
@@ -84,10 +84,10 @@ WARMUP.thema('pq1-magnetfeld', { unterthemen: [
       { a: R`Auf eine Ladung $q=2\cdot 10^{-6} C$ mit $v=500 m/s$ wirkt $F_L=10^{-3} N$ ($\vec{v}$ senkrecht zu $\vec{B}$). **Berechnen Sie** $B$.`, l: R`$B=1 T$`, w: R`$B=\frac{F_L}{q\cdot v}$`, p: '10**-3*N/(2*10**-6*C*500*m/s)', min: 1.5 },
     ],
     [
-      { a: R`Ein Proton fliegt nach rechts, das Magnetfeld zeigt nach oben (beides in der Zeichenebene). Wohin wirkt die Lorentzkraft?`, wahl: ['nach unten', 'aus der Zeichenebene heraus', 'in die Zeichenebene hinein'], l: 'B: aus der Zeichenebene heraus', w: 'rechte Hand: Daumen rechts, Zeigefinger oben', min: 1.5, afb: 2 },
+      { a: R`Ein Proton fliegt nach rechts, das Magnetfeld zeigt nach oben (beides in der Zeichenebene). Wohin wirkt die Lorentzkraft?`, wahl: ['nach unten', 'aus der Zeichenebene heraus', 'in die Zeichenebene hinein'], l: 'B: aus der Zeichenebene heraus', w: 'linke Hand: Daumen links (Ladung positiv), Zeigefinger oben', min: 1.5, afb: 2 },
       { a: R`Wie hängen die Lorentzkraft und die Kraft auf einen stromdurchflossenen Leiter zusammen?`, l: 'Die Kraft auf den Leiter ist die Summe der Lorentzkräfte auf die Ladungen.', min: 1 },
       { a: R`Ein Elektron und ein Proton fliegen gleich schnell senkrecht zum selben Magnetfeld. **Vergleichen Sie** die Lorentzkräfte.`, l: 'gleicher Betrag, entgegengesetzte Richtung', min: 1 },
-      { a: R`Welche Hand benutzt man bei der Drei-Finger-Regel für die Flugrichtung negativer Ladungen?`, l: 'die linke Hand', min: .5 },
+      { a: R`Ein positives Ion fliegt durch ein Magnetfeld. Wohin zeigt der Daumen bei der Drei-Finger-Regel mit der linken Hand?`, l: 'entgegen der Flugrichtung', w: 'Die Regel gilt für Elektronen.', min: .5 },
     ],
   ] },
   { id: 'spule', name: 'Feld einer langen Spule', saetze: [
@@ -108,7 +108,7 @@ WARMUP.thema('pq1-magnetfeld', { unterthemen: [
       { a: R`Das Diagramm gehört zu einer langen Spule. Wie groß ist die Stromstärke bei $B=15 mT$?`, l: R`$I=5 A$`, w: R`$3 mT$ je Ampere`, p: '15*mT*2*A/(6*mT)', min: 1,
         bild: { graph: { x: [0, 4], y: [0, 12], ex: 1, ey: 2, nx: '$I$ in A', ny: '$B$ in mT', linien: [[[0, 0], [4, 12]]], punkte: { ' ': [2, 6] } } } },
       { a: R`Bei einer Spule werden Windungszahl und Stromstärke verdoppelt, die Länge bleibt gleich. Wie ändert sich $B$ im Inneren?`, l: R`$B$ vervierfacht sich.`, min: 1 },
-      { a: R`Wie kann man den Nordpol einer stromdurchflossenen Spule mit der rechten Hand finden?`, l: 'Finger in technischer Stromrichtung, der Daumen zeigt zum Nordpol.', min: 1 },
+      { a: R`Wie kann man den Nordpol einer stromdurchflossenen Spule mit der linken Hand finden?`, l: 'Finger in Bewegungsrichtung der Elektronen, der Daumen zeigt zum Nordpol.', min: 1 },
     ],
   ] },
   { id: 'kreisbahn', name: 'Kreisbahn im Magnetfeld', saetze: [

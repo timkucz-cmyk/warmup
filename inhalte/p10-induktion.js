@@ -59,7 +59,7 @@ WARMUP.thema('p10-induktion', { unterthemen: [
   ] },
   { id: 'lorentz', name: 'Drei-Finger-Regel, Lorentzkraft', saetze: [
     [
-      { a: R`Was zeigen Daumen, Zeigefinger und Mittelfinger bei der Drei-Finger-Regel an?`, l: 'Daumen: Bewegung, Zeigefinger: Magnetfeld, Mittelfinger: Kraft', min: .5 },
+      { a: R`Was zeigen Daumen, Zeigefinger und Mittelfinger bei der Drei-Finger-Regel an?`, l: 'Daumen: Bewegung der Elektronen, Zeigefinger: Magnetfeld, Mittelfinger: Kraft', min: .5 },
       { a: R`Welche Hand nimmt man bei der Drei-Finger-Regel für bewegte Elektronen?`, l: 'die linke Hand', w: 'Daumen in Bewegungsrichtung der Elektronen', min: .5 },
       { a: R`Das Magnetfeld zeigt in die Zeichenebene hinein. In welche Richtung wirkt die Kraft auf das Elektron?`, l: 'nach unten', w: 'linke Hand: Daumen rechts, Zeigefinger hinein', min: 1.5, afb: 2, bild: feld(true, [.75, .75], [3.75, .75]) },
       { a: R`Wie heißt die Kraft auf bewegte Ladungen im Magnetfeld?`, l: 'Lorentzkraft', min: .5 },
@@ -73,7 +73,7 @@ WARMUP.thema('p10-induktion', { unterthemen: [
     [
       { a: R`Ein Leiter wird quer zu den Feldlinien bewegt. Warum entsteht zwischen seinen Enden eine Spannung?`, l: 'Die Lorentzkraft verschiebt die Elektronen zu einem Ende.', min: 1.5, afb: 2 },
       { a: R`Bewegungsrichtung und Magnetfeld werden beide umgekehrt. Wie ändert sich die Richtung der Lorentzkraft?`, l: 'gar nicht', w: 'zweimal umgekehrt', min: 1 },
-      { a: R`Welche Handregel gilt für die technische Stromrichtung (von Plus nach Minus)?`, l: 'die Drei-Finger-Regel mit der rechten Hand', min: .5 },
+      { a: R`Ein Proton fliegt nach rechts. Wohin zeigt der Daumen bei der Drei-Finger-Regel mit der linken Hand?`, l: 'nach links', w: 'Das Proton ist positiv, die Regel gilt für Elektronen.', min: .5 },
       { a: R`**Nenne** eine Größe, von der die Stärke der Lorentzkraft abhängt.`, l: 'z. B. Geschwindigkeit, Ladung, Stärke des Magnetfelds', min: .5 },
     ],
   ] },

@@ -43,7 +43,7 @@ function zeichnung(b) {
     const br = (t.replace(/_\{?|\}/g, '').length * .5 + .1) * (k === 'zahl' ? .7 : 1);
     if (!b.flaeche) k += ' halo'; // Linien hinter der Schrift aussparen
     rand(x, y, .45); rand(x - br / 2, y); rand(x + br / 2, y);
-    teile.push(`<text class="${/^[a-zA-Zα-ω]([₀-₉]*|_.+)$/.test(t) && !/gerade/.test(k) ? 'var' : ''} ${k}" x="${n(x)}" y="${n(y)}" dy=".34em">${(/gerade|zahl/.test(k) || / /.test(t) || !/[a-zα-ω]/.test(t) || /_/.test(t) || t.length < 2 ? esc(t) : esc(t).replace(/[a-zα-ω]/g, '<tspan class="var">$&</tspan>')).replace(/ /g, /gerade/.test(k) ? '\u00a0' : '\u202f').replace(/_\{?([A-Za-z,]+)\}?/, '<tspan dy=".25em" font-size=".7em">$1</tspan>')}</text>`);
+    teile.push(`<text class="${/^[a-zA-Zα-ω]([₀-₉]*|_.+)$/.test(t) && !/gerade/.test(k) ? 'var' : ''} ${k}" x="${n(x)}" y="${n(y)}" dy=".34em">${(/gerade|zahl/.test(k) || / /.test(t) || !/[a-zα-ω]/.test(t) || /_/.test(t) || t.length < 2 || /[A-Za-zÄÖÜäöüß]{3}/.test(t) ? esc(t).replace(/ /g, /gerade/.test(k) ? '\u00a0' : '\u202f') : esc(t).replace(/[a-zα-ω]/g, '<tspan class="var">$&</tspan>')).replace(/_\{?([A-Za-z,]+)\}?/, '<tspan dy=".25em" font-size=".7em">$1</tspan>')}</text>`);
   };
   const spitze = (x, y, w, k = '') => teile.push(`<path class="spitze ${k}" transform="translate(${n(x)} ${n(y)}) rotate(${n(w)})" d="M.3 0L-.12 .16L-.12 -.16z"/>`);
   const punkt = (p, k = '') => { rand(...p, .15); teile.push(`<circle class="spitze ${k}" cx="${n(p[0])}" cy="${n(p[1])}" r=".13"/>`); };

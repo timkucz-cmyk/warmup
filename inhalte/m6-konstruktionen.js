@@ -39,21 +39,21 @@ WARMUP.thema('m6-konstruktionen', { unterthemen: [
   ] },
   { id: 'bezeichnen', name: 'Winkel bezeichnen', saetze: [
     [
-      { a: R`**Gib** den Winkel $\alpha$ mit drei Punkten **an**.`, l: R`Winkel $ASB$`, w: 'Der Scheitel steht in der Mitte.', p: "'ASB'", min: .5, bild: winkel(55, { winkel: { ASB: '$\\alpha$' }, ecken: 'ASB' }) },
+      { a: R`**Gib** den Winkel $\alpha$ mit drei Punkten **an**.`, l: R`Winkel $ASB$`, w: R`Scheitel in der Mitte, gegen den Uhrzeigersinn von $A$ nach $B$`, p: "'ASB'", min: .5, bild: winkel(55, { winkel: { ASB: '$\\alpha$' }, ecken: 'ASB' }) },
       { a: R`Wie heißt der gemeinsame Anfangspunkt der beiden Schenkel?`, l: 'Scheitel (Scheitelpunkt)', min: .5 },
       { a: R`Welcher Punkt ist der Scheitel des Winkels $PQR$?`, l: R`$Q$`, w: 'der mittlere Buchstabe', min: .5 },
       { a: R`Welcher griechische Buchstabe ist das: $\beta$?`, l: 'Beta', min: .5 },
     ],
     [
-      { a: R`**Gib** den Winkel $\beta$ mit drei Punkten **an**.`, l: R`Winkel $BSC$`, w: R`Scheitel $S$, Schenkel durch $B$ und $C$`, p: "'BSC'", min: 1,
+      { a: R`**Gib** den Winkel $\beta$ mit drei Punkten **an**.`, l: R`Winkel $BSC$`, w: R`Scheitel $S$, gegen den Uhrzeigersinn von $B$ nach $C$`, p: "'BSC'", min: 1,
         bild: { punkte: { S: [0, 0], A: [4.5, 0], B: pol(4.5, 50), C: pol(4.5, 105) }, linien: ['SA', 'SB', 'SC'], winkel: { ASB: '$\\alpha$', BSC: '$\\beta$' }, ecken: 'ASBC', hoch: 4.6 } },
       { a: R`Welche zwei Strecken sind die Schenkel des Winkels $ACB$ im Dreieck $ABC$?`, l: R`$CA$ und $CB$`, w: R`Scheitel ist $C$.`, min: 1 },
       { a: R`Bei welchem Eckpunkt liegt im Dreieck $ABC$ üblicherweise der Winkel $\alpha$?`, l: R`bei $A$`, w: R`$\beta$ bei $B$, $\gamma$ bei $C$`, min: .5 },
     ],
     [
-      { a: R`Im Dreieck $ABC$ ist ein Winkel markiert. Welcher ist es?`, wahl: [R`Winkel $CBA$`, R`Winkel $BAC$`, R`Winkel $ACB$`], l: R`A: Winkel $CBA$`, w: R`Der Scheitel ist $B$.`, min: 1,
+      { a: R`Im Dreieck $ABC$ ist ein Winkel markiert. Welcher ist es?`, wahl: [R`Winkel $CBA$`, R`Winkel $BAC$`, R`Winkel $ACB$`], l: R`A: Winkel $CBA$`, w: R`Scheitel $B$, gegen den Uhrzeigersinn von $C$ nach $A$`, min: 1,
         bild: { punkte: { A: [0, 0], B: [6, 0], C: [2, 3.4] }, flaeche: 'ABC', ecken: 'ABC', winkel: { CBA: '$\\beta$' } } },
-      { a: R`Ida nennt einen Winkel mit dem Scheitel $T$ „Winkel $TUV$“. **Korrigiere** (Schenkel durch $U$ und $V$).`, l: R`Winkel $UTV$`, w: 'Der Scheitel gehört in die Mitte.', p: "'UTV'", min: 1, afb: 2 },
+      { a: R`Ida nennt einen Winkel mit dem Scheitel $T$ „Winkel $TUV$“. Er geht gegen den Uhrzeigersinn von $U$ nach $V$. **Korrigiere**.`, l: R`Winkel $UTV$`, w: 'Der Scheitel gehört in die Mitte.', p: "'UTV'", min: 1, afb: 2 },
       { a: R`Aus welchen Teilen besteht ein Winkel?`, l: 'aus einem Scheitel und zwei Schenkeln', min: .5 },
       { a: R`Der Winkel $ASB$ ist $70°$ groß. $SC$ teilt ihn, der Winkel $ASC$ ist $25°$ groß. Wie groß ist der Winkel $CSB$?`, l: R`$45°$`, w: R`$70°-25°$`, p: '70-25', min: 1 },
     ],

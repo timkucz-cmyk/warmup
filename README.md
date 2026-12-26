@@ -47,6 +47,9 @@ WARMUP.thema('m8-terme', { unterthemen: [           // Basal: { basal: true, unt
 
 - `hinweis: '…'` neben `unterthemen` erscheint in Auswahl und Beameransicht, z. B. „gerundete Beispielwerte“.
 
+- **Handregel**: durchgehend linke Hand mit Elektronenrichtung, für Leiter und Lorentzkraft. Positive Ladung: Daumen entgegen der Bewegung. Technische Stromrichtung nie als Grundlage der Handregel.
+- **Winkel mit drei Punkten**: gegen den Uhrzeigersinn lesen. Winkel $ABC$: Scheitel $B$, von $BA$ gegen den Uhrzeigersinn nach $BC$. Ohne Zeichnung den Drehsinn angeben.
+
 **Text:** `$…$` Formel (bricht nicht um, deshalb kurz halten), `**…**` Operator fett. In Formeln:
 - Dezimalkomma `2,5`; Einheit nach Leerzeichen: `2,5 cm^2`, `5 m/s^2`, `20 °C`, `4,7 kΩ`, `15 %`, `400 nm`, `3 µC`
 - Zusammengesetzte Einheit mit Produkt: `$ {6 kg} m/s$` (Leerzeichen nach dem ersten `$`); Unterthema-Namen ohne `$`
